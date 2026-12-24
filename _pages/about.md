@@ -24,7 +24,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 <span class="anchor" id="news"></span>
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 [TaiChi](https://doi.org/10.1109/TMC.2026.3767004) and [LEOscatter](https://doi.org/10.1109/TMC.2026.3763215) were accepted by **IEEE Transactions on Mobile Computing (TMC)**. I am the corresponding author of TaiChi.
-- *2026.11*: &nbsp;🎉🎉 EarTymp was conditionally accepted at **ACM MobiCom 2027**.
+- *2026.11*: &nbsp;🎉🎉 EarTymp was accepted at **ACM MobiCom 2027**.
 - *2026.08*: &nbsp;🎉🎉 AmbientRider is accepted by MobiCom 2026. See you in Austin, TX!
 - *2026.06*: &nbsp;🎉🎉 [VESTA](https://doi.org/10.1145/3831995) is accepted by UbiComp 2026, see you in Shanghai!
 - *2026.03*: &nbsp;🎉🎉 I am excited that ACLGuard has been awarded the **Golden Prize** in the International Exhibition of Inventions Geneva!
@@ -71,7 +71,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
   <div class="paper-box-text">
     <p class="publication-title">EarTymp: Tympanometry in an Earbud</p>
     <p>Jingqi Lin, <strong>Huixin Dong</strong>, Yizhen Zhang, Qian Zhang, Hua Zhang</p>
-    <p class="publication-note">Conditionally accepted</p>
+    <p class="publication-note">Accepted</p>
   </div>
 </div>
 
