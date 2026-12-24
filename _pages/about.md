@@ -23,6 +23,8 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 
 <span class="anchor" id="news"></span>
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 [TaiChi](https://doi.org/10.1109/TMC.2026.3767004) and [LEOscatter](https://doi.org/10.1109/TMC.2026.3763215) were accepted by **IEEE Transactions on Mobile Computing (TMC)**. I am the corresponding author of TaiChi.
+- *2026.11*: &nbsp;🎉🎉 EarTymp was conditionally accepted at **ACM MobiCom 2027**.
 - *2026.08*: &nbsp;🎉🎉 AmbientRider is accepted by MobiCom 2026. See you in Austin, TX!
 - *2026.06*: &nbsp;🎉🎉 [VESTA](https://doi.org/10.1145/3831995) is accepted by UbiComp 2026, see you in Shanghai!
 - *2026.03*: &nbsp;🎉🎉 I am excited that ACLGuard has been awarded the **Golden Prize** in the International Exhibition of Inventions Geneva!
@@ -45,19 +47,48 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 
 <div class="publication-list" id="publication-list" role="region" aria-label="Publications — scroll to view more" tabindex="0">
 <div class="paper-box publication-entry" data-selected="true">
+  <div class="paper-box-image"><span class="badge">IEEE TMC 2026</span></div>
+  <div class="paper-box-text">
+    <p class="publication-title">TaiChi: A Software-Defined Backscatter Platform with Unified Impedance Programming</p>
+    <p>Wei Wang, Lehuan Yang, <strong>Huixin Dong</strong><sup title="Corresponding author" aria-label="Corresponding author">✉</sup>, Qian Zhang</p>
+    <p class="publication-note">IEEE Transactions on Mobile Computing</p>
+    <p class="publication-links"><a href="https://doi.org/10.1109/TMC.2026.3767004">Paper</a></p>
+  </div>
+</div>
+
+<div class="paper-box publication-entry" data-selected="true">
+  <div class="paper-box-image"><span class="badge">IEEE TMC 2026</span></div>
+  <div class="paper-box-text">
+    <p class="publication-title">LEOscatter: LoRa Backscatter Localization with Low Earth Orbit Satellites</p>
+    <p>Wei Wang, Kun Zhang, <strong>Huixin Dong</strong>, Shuo Ding, Fei Xiao, Liang Chen, Jiancheng Ye, Yue Cao, Zhiqing Luo, Xianan Zhang</p>
+    <p class="publication-note">IEEE Transactions on Mobile Computing</p>
+    <p class="publication-links"><a href="https://doi.org/10.1109/TMC.2026.3763215">Paper</a></p>
+  </div>
+</div>
+
+<div class="paper-box publication-entry" data-selected="true">
+  <div class="paper-box-image"><span class="badge">MobiCom 2027</span></div>
+  <div class="paper-box-text">
+    <p class="publication-title">EarTymp: Tympanometry in an Earbud</p>
+    <p>Jingqi Lin, <strong>Huixin Dong</strong>, Yizhen Zhang, Qian Zhang, Hua Zhang</p>
+    <p class="publication-note">Conditionally accepted</p>
+  </div>
+</div>
+
+<div class="paper-box publication-entry" data-selected="true">
   <div class="paper-box-image"><span class="badge">MobiCom 2026 (CCF A)</span></div>
   <div class="paper-box-text">
-    <p class="publication-title">AmbientRider: Infrastructure-Independent Ambient Backscatter</p>
+    <p class="publication-title">AmbientRider: Towards Infrastructure-Independent Ambient LoRa Backscatter</p>
     <p><strong>Huixin Dong</strong>*, Lingyun Jin*, Renyi Zhi, Zhenkai Peng, Qian Zhang, Wei Wang</p>
 
-    <p class="publication-links"><a href="https://drive.google.com/file/d/1eZPYbVfQvK53UAK8T_noW9lRQZ_0R6lP/view">Video</a></p>
+    <p class="publication-links"><a href="https://doi.org/10.1145/3795866.3844473">Paper</a> · <a href="https://drive.google.com/file/d/1eZPYbVfQvK53UAK8T_noW9lRQZ_0R6lP/view">Video</a></p>
   </div>
 </div>
 
 <div class="paper-box publication-entry" data-selected="true">
   <div class="paper-box-image"><span class="badge">MobiCom 2025 (CCF A)</span></div>
   <div class="paper-box-text">
-    <p class="publication-title">PassiveBLE: Fully Commodity-Compatible BLE Backscatter</p>
+    <p class="publication-title">PassiveBLE: Towards Fully Commodity Compatible BLE Backscatter</p>
     <p><strong>Huixin Dong</strong>, Yijie Wu, Feiyu Li, Wei Kuang, Yuan He, Qian Zhang, Wei Wang</p>
 
     <p class="publication-links"><a href="https://dl.acm.org/doi/10.1145/3680207.3723465">Paper</a> · <a href="https://cdn.metaiot.group/files/slides/MobiCom2025_PassiveBLE_slides.pdf">Slides</a> · <a href="https://arxiv.org/pdf/2503.11490">PDF</a></p>
@@ -246,4 +277,4 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=otaumG6m98ukyWmMdrL50T7zsQ39RFF527f2J7usBxs&cl=ffffff&w=a"></script>
 </div>
 
-<small>Last updated: September 28, 2026.</small>
+<small>Last updated: December 24, 2026.</small>
