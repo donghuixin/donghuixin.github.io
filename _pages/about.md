@@ -47,7 +47,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 
 <div class="publication-list" id="publication-list" role="region" aria-label="Publications — scroll to view more" tabindex="0">
 <div class="paper-box publication-entry" data-selected="true">
-  <div class="paper-box-image"><span class="badge">IEEE TMC 2026</span></div>
+  <div class="paper-box-image"><span class="badge" title="CCF A in the 2026 catalogue. SCIE indexed and JCR Q1 in the 2026 release (2025 data).">IEEE TMC 2026 (CCF A, SCI Q1)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">TaiChi: A Software-Defined Backscatter Platform with Unified Impedance Programming</p>
     <p>Wei Wang, Lehuan Yang, <strong>Huixin Dong</strong><sup title="Corresponding author" aria-label="Corresponding author">✉</sup>, Qian Zhang</p>
@@ -57,7 +57,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="false" hidden>
-  <div class="paper-box-image"><span class="badge">IEEE TMC 2026</span></div>
+  <div class="paper-box-image"><span class="badge" title="CCF A in the 2026 catalogue. SCIE indexed and JCR Q1 in the 2026 release (2025 data).">IEEE TMC 2026 (CCF A, SCI Q1)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">LEOscatter: LoRa Backscatter Localization with Low Earth Orbit Satellites</p>
     <p>Wei Wang, Kun Zhang, <strong>Huixin Dong</strong>, Shuo Ding, Fei Xiao, Liang Chen, Jiancheng Ye, Yue Cao, Zhiqing Luo, Xianan Zhang</p>
@@ -67,7 +67,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="false" hidden>
-  <div class="paper-box-image"><span class="badge">IEEE TMC 2026</span></div>
+  <div class="paper-box-image"><span class="badge" title="CCF A in the 2026 catalogue. SCIE indexed and JCR Q1 in the 2026 release (2025 data).">IEEE TMC 2026 (CCF A, SCI Q1)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">SecureTag: WiFi Backscatter with Encryption</p>
     <p>Yijie Wu, Zhiqing Luo, <strong>Huixin Dong</strong>, Jiancheng Ye, Wei Wang<sup title="Corresponding author" aria-label="Corresponding author">✉</sup></p>
@@ -77,7 +77,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="true">
-  <div class="paper-box-image"><span class="badge">MobiCom 2027</span></div>
+  <div class="paper-box-image"><span class="badge">MobiCom 2027 (CCF A)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">EarTymp: Tympanometry in an Earbud</p>
     <p>Jingqi Lin, <strong>Huixin Dong</strong>, Yizhen Zhang, Qian Zhang, Hua Zhang</p>
@@ -126,7 +126,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="true">
-  <div class="paper-box-image"><span class="badge">SenSys-RFCom 2024<br>(🏆 Best Paper)</span></div>
+  <div class="paper-box-image"><span class="badge">RFCom 2024 (SenSys Workshop)<br>(🏆 Best Paper)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">A Unified Tunnel-diode Based Low Power Signal Waveform Transform Hardware for RF Computing</p>
     <p><strong>Huixin Dong</strong>, Liu Yang, Lehuan Yang, Zhiqing Luo, Chunshen Li, Xianan Zhang, Wei Wang</p>
@@ -146,7 +146,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="false" hidden>
-  <div class="paper-box-image"><span class="badge" title="JCR Q1: 2025 data released June 2026.">IMWUT 2026 (CCF A, JCR Q1)</span></div>
+  <div class="paper-box-image"><span class="badge" title="CCF A refers to UbiComp. JCR Q1 uses 2025 journal data for IMWUT, which is indexed in ESCI.">IMWUT 2026 / UbiComp 2026 (CCF A, JCR Q1)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">VESTA: In-Vehicle Sensing with GNSS Satellite Signals</p>
     <p>Ning Wang, <strong>Huixin Dong</strong>, Minhao Cui, Lili Qiu, Jie Xiong and Wei Wang</p>
@@ -156,7 +156,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="false" hidden>
-  <div class="paper-box-image"><span class="badge" title="JCR Q1: 2025 data released June 2026.">IMWUT 2022 / UbiComp 2023 (CCF A, JCR Q1)</span></div>
+  <div class="paper-box-image"><span class="badge" title="CCF A refers to UbiComp. JCR Q1 uses 2025 journal data for IMWUT, which is indexed in ESCI.">IMWUT 2022 / UbiComp 2023 (CCF A, JCR Q1)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">C-Cube: Rethinking distributed beamforming for concurrent charging in backscatter networks</p>
     <p>Shiyue He, Wenyuan Ma, <strong>Huixin Dong</strong>, Lixia Xiao, Tao Jiang</p>
@@ -166,7 +166,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="false" hidden>
-  <div class="paper-box-image"><span class="badge">ACM TIOT 2026 (JCR Q2)</span></div>
+  <div class="paper-box-image"><span class="badge" title="JCR quartile from the 2026 release (2025 data).">ACM TIOT 2026 (JCR Q2)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">Reliable Battery-free Backscatter Video Transmission for Ubiquitous Vision-based Sensing</p>
     <p><strong>Huixin Dong</strong>, Xinyi Wu, Liu Yang, Xianan Zhang, Guochao Song, Wei Wang</p>
@@ -176,7 +176,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="false" hidden>
-  <div class="paper-box-image"><span class="badge" title="JCR Q1: 2024 data, released June 2025. Source: IEEE Title List, January 2026.">IEEE IoT-J 2025 (JCR Q1)</span></div>
+  <div class="paper-box-image"><span class="badge" title="JCR quartile from the 2026 release (2025 data), as listed by IEEE in December 2026.">IEEE IoT-J 2025 (JCR Q1)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">Accurate Indoor Localization for Bluetooth Low Energy Backscatter</p>
     <p>Zhiqing Luo, Weiming Li, Yijie Wu, <strong>Huixin Dong</strong>, Luanjian Bian, Wei Wang</p>
@@ -186,7 +186,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="false" hidden>
-  <div class="paper-box-image"><span class="badge" title="JCR Q1: 2024 data, released June 2025. Source: IEEE Title List, January 2026.">IEEE IoT-J 2020 (JCR Q1)</span></div>
+  <div class="paper-box-image"><span class="badge" title="JCR quartile from the 2026 release (2025 data), as listed by IEEE in December 2026.">IEEE IoT-J 2020 (JCR Q1)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">FreeScatter: Enabling concurrent backscatter communication using antenna arrays</p>
     <p>Qianyi Huang, Guochao Song, Wei Wang, <strong>Huixin Dong</strong>, Jin Zhang, Qian Zhang</p>
@@ -196,7 +196,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="false" hidden>
-  <div class="paper-box-image"><span class="badge" title="JCR Q1: 2024 data, released June 2025. Source: IEEE Title List, January 2026.">IEEE TVT 2023 (JCR Q1)</span></div>
+  <div class="paper-box-image"><span class="badge" title="JCR quartile from the 2026 release (2025 data), as listed by IEEE in December 2026.">IEEE TVT 2023 (JCR Q1)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">WiSion: Bolstering MAV 3D indoor state estimation by embracing multipath of WiFi</p>
     <p>Fei Xiao, Shengkai Zhang, Sheyang Tang, Shaojie Shen, <strong>Huixin Dong</strong>, Yi Zhong</p>
@@ -206,7 +206,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="false" hidden>
-  <div class="paper-box-image"><span class="badge" title="T1: CAST high-quality journal lists compiled by CCF and the China Institute of Communications; JCR Q2: 2025 data.">FITEE 2022 (T1, JCR Q2)</span></div>
+  <div class="paper-box-image"><span class="badge" title="JCR Q2 uses 2024 data for FITEE.">FITEE 2022 (JCR Q2)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">Ultra-low-power backscatter-based software-defined radio for intelligent and simplified IoT network</p>
     <p><strong>Huixin Dong</strong>, Wei Kuang, Fei Xiao, Lihai Liu, Feng Xiang, Wei Wang, Jianhua He</p>
@@ -216,7 +216,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <div class="paper-box publication-entry" data-selected="false" hidden>
-  <div class="paper-box-image"><span class="badge">MobiCom 2024 (CCF A, Demo)</span></div>
+  <div class="paper-box-image"><span class="badge">MobiCom 2024 (Demo)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">Real-time Respiration Sensing with Pervasive GPS Signals</p>
     <p>Ning Wang, <strong>Huixin Dong</strong>, Minhao Cui, Lili Qiu, Jie Xiong, Wei Wang</p>
