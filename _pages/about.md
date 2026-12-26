@@ -145,7 +145,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
   </div>
 </div>
 
-<div class="paper-box publication-entry" data-selected="true">
+<div class="paper-box publication-entry" data-selected="false" hidden>
   <div class="paper-box-image"><span class="badge" title="JCR Q1: 2025 data released June 2026.">IMWUT 2026 (CCF A, JCR Q1)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">VESTA: In-Vehicle Sensing with GNSS Satellite Signals</p>
@@ -155,7 +155,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
   </div>
 </div>
 
-<div class="paper-box publication-entry" data-selected="true">
+<div class="paper-box publication-entry" data-selected="false" hidden>
   <div class="paper-box-image"><span class="badge" title="JCR Q1: 2025 data released June 2026.">IMWUT 2022 / UbiComp 2023 (CCF A, JCR Q1)</span></div>
   <div class="paper-box-text">
     <p class="publication-title">C-Cube: Rethinking distributed beamforming for concurrent charging in backscatter networks</p>
