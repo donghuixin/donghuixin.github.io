@@ -23,7 +23,7 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 
 <span class="anchor" id="news"></span>
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 [TaiChi](https://doi.org/10.1109/TMC.2026.3767004) and [LEOscatter](https://doi.org/10.1109/TMC.2026.3763215) were accepted by **IEEE Transactions on Mobile Computing (TMC)**. I am the corresponding author of TaiChi.
+- *2026.12*: &nbsp;🎉🎉 Three backscatter papers were accepted by **IEEE Transactions on Mobile Computing (TMC)** — [TaiChi](https://doi.org/10.1109/TMC.2026.3767004) (programmable impedance), [LEOscatter](https://doi.org/10.1109/TMC.2026.3763215) (satellite-assisted localization), and [SecureTag](https://doi.org/10.1109/TMC.2026.3766485) (encrypted WiFi communication). I am the corresponding author of TaiChi.
 - *2026.11*: &nbsp;🎉🎉 EarTymp was accepted at **ACM MobiCom 2027**.
 - *2026.08*: &nbsp;🎉🎉 AmbientRider is accepted by MobiCom 2026. See you in Austin, TX!
 - *2026.06*: &nbsp;🎉🎉 [VESTA](https://doi.org/10.1145/3831995) is accepted by UbiComp 2026, see you in Shanghai!
@@ -56,13 +56,23 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
   </div>
 </div>
 
-<div class="paper-box publication-entry" data-selected="true">
+<div class="paper-box publication-entry" data-selected="false" hidden>
   <div class="paper-box-image"><span class="badge">IEEE TMC 2026</span></div>
   <div class="paper-box-text">
     <p class="publication-title">LEOscatter: LoRa Backscatter Localization with Low Earth Orbit Satellites</p>
     <p>Wei Wang, Kun Zhang, <strong>Huixin Dong</strong>, Shuo Ding, Fei Xiao, Liang Chen, Jiancheng Ye, Yue Cao, Zhiqing Luo, Xianan Zhang</p>
     <p class="publication-note">IEEE Transactions on Mobile Computing</p>
     <p class="publication-links"><a href="https://doi.org/10.1109/TMC.2026.3763215">Paper</a></p>
+  </div>
+</div>
+
+<div class="paper-box publication-entry" data-selected="false" hidden>
+  <div class="paper-box-image"><span class="badge">IEEE TMC 2026</span></div>
+  <div class="paper-box-text">
+    <p class="publication-title">SecureTag: WiFi Backscatter with Encryption</p>
+    <p>Yijie Wu, Zhiqing Luo, <strong>Huixin Dong</strong>, Jiancheng Ye, Wei Wang<sup title="Corresponding author" aria-label="Corresponding author">✉</sup></p>
+    <p class="publication-note">IEEE Transactions on Mobile Computing</p>
+    <p class="publication-links"><a href="https://doi.org/10.1109/TMC.2026.3766485">Paper</a></p>
   </div>
 </div>
 
@@ -277,4 +287,4 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=otaumG6m98ukyWmMdrL50T7zsQ39RFF527f2J7usBxs&cl=ffffff&w=a"></script>
 </div>
 
-<small>Last updated: December 24, 2026.</small>
+<small>Last updated: December 26, 2026.</small>
