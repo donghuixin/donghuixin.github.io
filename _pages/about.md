@@ -288,3 +288,5 @@ My HUST email account has been revoked. Kindly use my Gmail address for future c
 </div>
 
 <small>Last updated: December 26, 2026.</small>
+
+<small><a href="/LICENSE-MITNC-1.0.txt">MIT + NO CLAUDE (MITNC-1.0)</a> · Original site code only</small>
