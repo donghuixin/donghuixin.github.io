@@ -70,3 +70,7 @@ Some examples:
 - AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
 - AcadHomepage is influenced by the github repo [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes), which is distributed under the MIT License.
 - AcadHomepage is influenced by the github repo [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io), which is distributed under the MIT License.
+
+## Website code license and crawler policy
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC-1.0.txt) applies only to original website source code owned by Huixin Dong. Existing third-party licenses remain in force; website content, publications, images and other non-code assets are not relicensed. See [robots.txt](robots.txt) for the Anthropic crawler opt-out.
